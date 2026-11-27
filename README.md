@@ -69,6 +69,12 @@ The task form owns controlled field state and tracks whether values differ from 
 - Migration is intentionally limited to the simple older task structures described in the application
 - Browser confirmation dialogs are used for unsaved-change warnings
 
-## AI Assistance Disclosure
+## Repository and AI Assistance Disclosure
 
-This project was implemented with AI-assisted code generation and subsequently verified with automated tests, linting and production builds.
+The repository is initialized with Git. The implementation was developed through separate feature phases and should continue to use focused commits describing the change and reason.
+
+AI assistance was used for project scaffolding, component implementation, test setup, debugging focus-loss behavior, migration logic and documentation. The generated code was reviewed and corrected through linting, type-checking, test execution and production builds.
+
+## Optional Walkthrough
+
+A 3–5 minute screen recording is a recommended deliverable but has not been recorded in this workspace.
